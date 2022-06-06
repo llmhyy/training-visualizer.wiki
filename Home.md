@@ -47,10 +47,4 @@ $ pip -r install requirements.txt
 3. Open `http://localhost:6006/standalone.html`.  
 > *Noted that https will report error, replace with http*
 
-2022.06.02
-todo：
-1. Color the background point
-2. display the selected points
-3. redesign confirmed point， noisy data，
-
 
