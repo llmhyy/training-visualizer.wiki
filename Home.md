@@ -44,6 +44,8 @@ $ conda create -n timevis python=3.7
 $ cd path/to/DLVisDebugger
 $ pip -r install requirements.txt
 ```
+The default version of pytorch is 1.10.0+cu113. User should customize the version of pytorch according to their machine.
+Check which pytorch version to select from [here](https://pytorch.org/get-started/locally/)
 # start
 
 1. start backend
