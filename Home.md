@@ -44,8 +44,22 @@ $ conda create -n timevis python=3.7
 $ cd path/to/DLVisDebugger
 $ pip -r install requirements.txt
 ```
-The default version of pytorch is 1.10.0+cu113. User should customize the version of pytorch according to their machine.
+User should customize the version of pytorch according to their machine. The default version of pytorch is 1.10.0+cu113. 
+```console
+~$ conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch
+```
 Check which pytorch version to select from [here](https://pytorch.org/get-started/locally/)
+
+5. download toy dataset to play with
+
+```console
+~$ pip install gdown # for downloading large file from google drive
+~$ cd path/to/data_folder
+~$ gdown https://drive.google.com/u/1/uc?id=1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
+~$ unzip toy_model.zip
+~$ rm toy_model.zip # (optional)in case low drive storage
+```
+
 # start
 
 1. start backend
