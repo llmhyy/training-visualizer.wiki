@@ -1,6 +1,20 @@
 # download 
-1. install Bazel： [reference](https://docs.bazel.build/versions/main/install-os-x.html)
+1. install Bazel： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
 
+example: ubuntu
+```console
+~$ sudo apt install apt-transport-https curl gnupg
+~$ curl -fsSL https://bazel.build/bazel-release.pub.gpg | gpg --dearmor > bazel.gpg
+~$ sudo mv bazel.gpg /etc/apt/trusted.gpg.d/
+~$ echo "deb [arch=amd64] https://storage.googleapis.com/bazel-apt stable jdk1.8" | sudo tee /etc/apt/sources.list.d/bazel.list
+~$ sudo apt update && sudo apt install bazel
+```
+to specify the version of bazel use ```sudo apt install bazel-5.2.0```. 
+
+check whether installation successful
+```console
+~$ bazel --version
+```
 2.  download frontend and backend repos
 ```console
 ~$ cd git_space
