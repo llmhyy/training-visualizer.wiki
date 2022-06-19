@@ -58,7 +58,10 @@ Check which pytorch version to select from [here](https://pytorch.org/get-starte
 ~$ gdown https://drive.google.com/u/1/uc?id=1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
 ~$ unzip toy_model.zip
 ~$ rm toy_model.zip # (optional)in case low drive storage
-```
+~$ cd resnet18_cifar10
+~$ sh run.sh
+```.
+You can specify which gpu to use in config.py. If none, set ```"GPU"=None```. The default is ```"GPU"="0"```.
 
 # start
 
