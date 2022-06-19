@@ -48,6 +48,7 @@ $ bash Miniconda3-py39_4.12.0-Linux-x86_64.sh
 
 ```console
 $ conda create -n timevis python=3.7
+$ conda activate timevis
 $ cd path/to/DLVisDebugger
 $ pip -r install requirements.txt
 ```
