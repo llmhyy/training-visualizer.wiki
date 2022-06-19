@@ -55,7 +55,7 @@ Check which pytorch version to select from [here](https://pytorch.org/get-starte
 ```console
 ~$ pip install gdown # for downloading large file from google drive
 ~$ cd path/to/data_folder
-~$ gdown https://drive.google.com/u/1/uc?id=1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
+~$ gdown https://drive.google.com/file/d/1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
 ~$ unzip toy_model.zip
 ~$ rm toy_model.zip # (optional)in case low drive storage
 ```
