@@ -50,7 +50,7 @@ $ bash Miniconda3-py39_4.12.0-Linux-x86_64.sh
 $ conda create -n timevis python=3.7
 $ conda activate timevis
 $ cd path/to/DLVisDebugger
-$ pip -r install requirements.txt
+$ pip install -r requirements.txt
 ```
 User should customize the version of pytorch according to their machine. The default version of pytorch is 1.10.0+cu113. 
 ```console
