@@ -3,42 +3,49 @@
 
 example: ubuntu
 ```console
-~$ sudo apt install apt-transport-https curl gnupg
-~$ curl -fsSL https://bazel.build/bazel-release.pub.gpg | gpg --dearmor > bazel.gpg
-~$ sudo mv bazel.gpg /etc/apt/trusted.gpg.d/
-~$ echo "deb [arch=amd64] https://storage.googleapis.com/bazel-apt stable jdk1.8" | sudo tee /etc/apt/sources.list.d/bazel.list
-~$ sudo apt update && sudo apt install bazel
+$ sudo apt install apt-transport-https curl gnupg
+$ curl -fsSL https://bazel.build/bazel-release.pub.gpg | gpg --dearmor > bazel.gpg
+$ sudo mv bazel.gpg /etc/apt/trusted.gpg.d/
+$ echo "deb [arch=amd64] https://storage.googleapis.com/bazel-apt stable jdk1.8" | sudo tee /etc/apt/sources.list.d/bazel.list
+$ sudo apt update && sudo apt install bazel
 ```
 to specify the version of bazel use ```sudo apt install bazel-5.2.0```. 
 
 check whether installation successful
 ```console
-~$ bazel --version
+$ bazel --version
 ```
 2.  download frontend and backend repos
 ```console
-~$ cd git_space
+$ cd git_space
 # timevis
-~$ git clone https://github.com/xianglinyang/DLVisDebugger.git
+$ git clone https://github.com/xianglinyang/DLVisDebugger.git
 # active learning related
-~$ git clone https://github.com/xianglinyang/ActiveLearning.git
+$ git clone https://github.com/xianglinyang/ActiveLearning.git
 # frontend
-~$ git clone https://github.com/llmhyy/training-visualization-frontend.git
+$ git clone https://github.com/llmhyy/training-visualization-frontend.git
 ```
 3. config
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
 > 3.1 modify server.py line 32, put your local path of **DLVisDebugger** there
 ```console
-~$ vim git_space/training-visualization-frontend/server/server.py
+$ vim git_space/training-visualization-frontend/server/server.py
 ```
 > 3.2 modify BackendAdapter.py line 17 and line 31, put your local path of **DLVisDebugger** and **Activelearning** there
 ```console
-~$ vim git_space/training-visualization-frontend/server/BackendAdapter.py
+$ vim git_space/training-visualization-frontend/server/BackendAdapter.py
 ```
 
 
-4. Requirements to run backend are in ```requirements.txt``` under backend repo
+4. Requirements to run backend are in ```requirements.txt``` under backend repo.
+
+conda downloading instruction from [here](https://docs.anaconda.com/anaconda/install/linux/). One simple instruction here:
+```console
+$ wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.12.0-Linux-x86_64.sh
+$ bash Miniconda3-py39_4.12.0-Linux-x86_64.sh
+```
+
 ```console
 $ conda create -n timevis python=3.7
 $ cd path/to/DLVisDebugger
@@ -46,36 +53,36 @@ $ pip -r install requirements.txt
 ```
 User should customize the version of pytorch according to their machine. The default version of pytorch is 1.10.0+cu113. 
 ```console
-~$ conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch
+$ conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch
 ```
 Check which pytorch version to select from [here](https://pytorch.org/get-started/locally/)
 
 5. download toy dataset to play with
 
 ```console
-~$ pip install gdown # for downloading large file from google drive
-~$ cd path/to/data_folder
-~$ gdown https://drive.google.com/u/1/uc?id=1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
-~$ unzip toy_model.zip
-~$ rm toy_model.zip # (optional)in case low drive storage
-~$ cd resnet18_cifar10
-~$ sh run.sh
-```.
-You can specify which gpu to use in config.py. If none, set ```"GPU"=None```. The default is ```"GPU"="0"```.
+$ pip install gdown # for downloading large file from google drive
+$ cd path/to/data_folder
+$ gdown https://drive.google.com/u/1/uc?id=1vpavoxajCMr5bLNs5SmXV__pL4i37b6d
+$ unzip toy_model.zip
+$ rm toy_model.zip # (optional)in case low drive storage
+$ cd resnet18_cifar10
+$ sh run.sh
+```
+You can specify which gpu to use in config.py. If none, set ```"GPU"=None```. The default is ```"GPU"="0"```
 
 # start
 
 1. start backend
 ```console
-~$(base) conda activate timevis
-~$(timevis) cd training-visualization-frontend/server
-~$(timevis) python server.py
+$(base) conda activate timevis
+$(timevis) cd training-visualization-frontend/server
+$(timevis) python server.py
 ```
 2. start frontend
 > no need of specified environment
 ```console
-~$ cd training-visualization-frontend/tensorboard
-~$ bazel run tensorboard/plugins/projector/vz_projector:standalone
+$ cd training-visualization-frontend/tensorboard
+$ bazel run tensorboard/plugins/projector/vz_projector:standalone
 ```
 3. Open `http://localhost:6006/standalone.html`.  
 > *Noted that https will report error, replace with http*
