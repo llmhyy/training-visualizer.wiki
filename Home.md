@@ -82,8 +82,8 @@ $(timevis) python server.py
 2. start frontend
 > no need of specified environment
 ```console
-$ cd training-visualization-frontend/tensorboard
-$ bazel run tensorboard/plugins/projector/vz_projector:standalone
+$(timevis) cd training-visualization-frontend/tensorboard
+$(timevis) bazel run tensorboard/plugins/projector/vz_projector:standalone
 ```
 3. Open `http://localhost:6006/standalone.html`.  
 > *Noted that https will report error, replace with http*
