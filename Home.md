@@ -1,5 +1,20 @@
 # download 
-1. install Bazel： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
+1. install Bazel for mac： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
+
+2. install Bazel for windows:[reference](https://docs.bazel.build/versions/main/install-windows.html) <br/>
+   (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br/>
+   (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) | [bazel-3.2.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/3.2.0/bazel-3.2.0-windows-x86_64.exe)<br/>
+   (3) Set up environment  
+      ```
+      set PATH=%PATH%;<path to the Bazel binary>
+      ```
+      check the istallation is correct,try to run:
+      ```
+      bazel version
+      ```
+   (4)Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
+   
+    tips:1. Recommendation: Run Bazel from PowerShell.
 
 example: ubuntu
 ```console
