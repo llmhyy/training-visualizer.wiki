@@ -14,7 +14,8 @@
       ```
    (4)Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
    
-    tips:1. Recommendation: Run Bazel from PowerShell.
+    tips:1.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)
+         2. Recommendation: Run Bazel from PowerShell.
 
 example: ubuntu
 ```console
