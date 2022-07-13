@@ -104,6 +104,7 @@ $(timevis) cd training-visualization-frontend/tensorboard
 $(timevis) bazel run tensorboard/plugins/projector/vz_projector:standalone
 ```
 3. Open `http://localhost:6006/standalone.html`.  
+  （windows sometimes may use 6007）
 > *Noted that https will report error, replace with http*
 
 
