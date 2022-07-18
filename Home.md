@@ -21,9 +21,10 @@
       it.
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
    
-    tips:1.use the branch "withoutBackend"
-         1.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)<br/>
-         2. Recommendation: Run Bazel from PowerShell.
+    ***tips:***
+         1.use the branch "withoutBackend"
+         2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)<br/>
+         3. Recommendation: Run Bazel from PowerShell.
  
 
 example: ubuntu
