@@ -13,6 +13,7 @@
       bazel version
       ```
    (4)Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
+      [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
    
     tips:1.use the branch "withoutBackend"
          1.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)<br/>
