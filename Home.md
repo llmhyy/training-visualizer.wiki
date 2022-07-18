@@ -1,4 +1,4 @@
-# download 
+# download bazel
 
 1. install Bazel for mac： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
 
@@ -26,17 +26,7 @@
          1.use the branch "withoutBackend"
          2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)<br/>
          3. Recommendation: Run Bazel from PowerShell.
-3. start frontend
-> no need of specified environment
-```console
-$(timevis) cd training-visualization-frontend/tensorboard
-$(timevis) bazel run tensorboard/plugins/projector/vz_projector:standalone
-```
-4. Open `http://localhost:6006/standalone.html`.  
-  （windows sometimes may use 6007）
-> *Noted that https will report error, replace with http*
 
- 
 
 example: ubuntu
 ```console
@@ -116,5 +106,14 @@ $(base) conda activate timevis
 $(timevis) cd training-visualization-frontend/server
 $(timevis) python server.py
 ```
+2. start frontend
+> no need of specified environment
+```console
+$(timevis) cd training-visualization-frontend/tensorboard
+$(timevis) bazel run tensorboard/plugins/projector/vz_projector:standalone
+```
+3. Open `http://localhost:6006/standalone.html`.  
+  （windows sometimes may use 6007）
+> *Noted that https will report error, replace with http*
 
 
