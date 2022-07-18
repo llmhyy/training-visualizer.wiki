@@ -5,15 +5,7 @@
 2. install Bazel for windows:[reference](https://docs.bazel.build/versions/main/install-windows.html) <br/>
    (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br/>
    (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) | [bazel-3.2.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/3.2.0/bazel-3.2.0-windows-x86_64.exe)<br/>
-   (3) Set up environment  
-      ```
-      set PATH=%PATH%;<path to the Bazel binary>
-      ```
-      check the istallation is correct,try to run:
-      ```
-      bazel version
-      ```
-   (4) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
+   (3) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
        MSYS2 is a software distro and building platform for Windows. It contains Bash and common Unix tools (like grep, tar, 
        git).
 
@@ -21,11 +13,15 @@
       but there may be more (e.g. Starlark rules). Bazel shows an error if a build target needs Bash but Bazel could not locate 
       it.
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
-      add environment variable: C:\msys64\usr\bin
-      Open cmd with administrative privileges and install some environmental packages of msys2 in turn
+      
+  (4) add environment variable: 
+      BAZEL_SH =C:\msys64\usr\bin\bash.exe
+      Rename the previously downloaded bazel-3.2.0-windows-x86_64.exe to bazel.exe and put it in C:\msys64
+      Administrator runs cmd to verify   
       ```console
-         pacmac -Su      
-      ```
+       bazel version
+      ```   
+    
 
    
     ***tips:***
