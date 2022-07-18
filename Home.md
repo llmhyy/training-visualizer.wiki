@@ -43,7 +43,7 @@ check whether installation successful
 ```console
 $ bazel --version
 ```
-2.  download frontend and backend repos
+# download frontend and backend repos
 ```console
 $ cd git_space
 # timevis
@@ -53,7 +53,7 @@ $ git clone https://github.com/xianglinyang/ActiveLearning.git
 # frontend
 $ git clone https://github.com/llmhyy/training-visualization-frontend.git
 ```
-3. config
+#  config
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
 > 3.1 modify server.py line 32, put your local path of **DLVisDebugger** there
@@ -66,7 +66,7 @@ $ vim git_space/training-visualization-frontend/server/BackendAdapter.py
 ```
 
 
-4. Requirements to run backend are in ```requirements.txt``` under backend repo.
+#  Requirements to run backend are in ```requirements.txt``` under backend repo.
 
 conda downloading instruction from [here](https://docs.anaconda.com/anaconda/install/linux/). One simple instruction here:
 ```console
@@ -86,7 +86,7 @@ $ conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch
 ```
 Check which pytorch version to select from [here](https://pytorch.org/get-started/locally/)
 
-5. download toy dataset to play with
+#  download toy dataset to play with
 
 ```console
 $ pip install gdown # for downloading large file from google drive
