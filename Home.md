@@ -11,7 +11,7 @@
 
       You will need MSYS2 to build, test, or run targets that depend on Bash. Typically these are genrule, sh_binary, sh_test, 
       but there may be more (e.g. Starlark rules). Bazel shows an error if a build target needs Bash but Bazel could not locate 
-      it.
+      it.(In fact, it is to create a linux-like environment for bazel under windows.)
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
       
   (4) add environment variable: <br/>
@@ -26,8 +26,7 @@
    
     ***tips:***
          1.use the branch "withoutBackend"
-         2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)<br/>
-         3. Recommendation: Run Bazel from PowerShell.
+         2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)
 
 
 example: ubuntu
