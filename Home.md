@@ -18,10 +18,9 @@
       BAZEL_SH =C:\msys64\usr\bin\bash.exe<br/>
       Rename the previously downloaded bazel-3.2.0-windows-x86_64.exe to bazel.exe and put it in C:\msys64
       Administrator runs cmd to verify   
-      ```console
-       bazel version
-
-      ```   
+```console
+$ bazel --version
+```
     
 
    
