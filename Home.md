@@ -21,6 +21,12 @@
       but there may be more (e.g. Starlark rules). Bazel shows an error if a build target needs Bash but Bazel could not locate 
       it.
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
+      add environment variable: C:\msys64\usr\bin
+      Open cmd with administrative privileges and install some environmental packages of msys2 in turn
+      ```console
+         pacmac -Su      
+      ```
+
    
     ***tips:***
          1.use the branch "withoutBackend"
