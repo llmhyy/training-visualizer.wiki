@@ -7,11 +7,7 @@
    (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) | [bazel-3.2.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/3.2.0/bazel-3.2.0-windows-x86_64.exe)<br/>
    (3) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
        MSYS2 is a software distro and building platform for Windows. It contains Bash and common Unix tools (like grep, tar, 
-       git).
-
-      You will need MSYS2 to build, test, or run targets that depend on Bash. Typically these are genrule, sh_binary, sh_test, 
-      but there may be more (e.g. Starlark rules). Bazel shows an error if a build target needs Bash but Bazel could not locate 
-      it.(In fact, it is to create a linux-like environment for bazel under windows.)
+       git).(In fact, it is to create a linux-like environment for bazel under windows.)
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
 
       You will likely need these to build and run targets that depend on Bash. MSYS2 does not install these tools by default, so 
