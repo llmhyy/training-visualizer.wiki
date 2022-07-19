@@ -14,7 +14,7 @@ $ git clone https://github.com/llmhyy/training-visualization-frontend.git
 1. install Bazel for mac： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
 
 2. install Bazel for windows:[reference](https://docs.bazel.build/versions/main/install-windows.html) <br/>
-   (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145)<br/>
+   (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145) (If it prompts that other versions have been installed during the installation process, there is no need to repeat the installation)<br/>
    (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) | [bazel-3.2.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/3.2.0/bazel-3.2.0-windows-x86_64.exe)<br/>
    (3) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
        MSYS2 is a software distro and building platform for Windows. It contains Bash and common Unix tools (like grep, tar, 
