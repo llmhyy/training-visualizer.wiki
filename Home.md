@@ -58,7 +58,7 @@ check whether installation successful
 $ bazel --version
 ```
 
-#  config
+#  config （backend）
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
 > 3.1 modify server.py line 32, put your local path of **DLVisDebugger** there
@@ -71,7 +71,7 @@ $ vim git_space/training-visualization-frontend/server/BackendAdapter.py
 ```
 
 
-#  Requirements to run backend are in ```requirements.txt``` under backend repo.
+#  Requirements to run backend are in ```requirements.txt``` under backend repo. （backend）
 
 conda downloading instruction from [here](https://docs.anaconda.com/anaconda/install/linux/). One simple instruction here:
 ```console
