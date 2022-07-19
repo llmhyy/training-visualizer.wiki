@@ -61,13 +61,9 @@ $ bazel --version
 #  config （backend）
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
-> 3.1 modify server.py line 32, put your local path of **DLVisDebugger** there
+> 3.1 modify BackendAdapter.py line 17 and line 31, put your local path of **DLVisDebugger** and **Activelearning** there
 ```console
-$ vim git_space/training-visualization-frontend/server/server.py
-```
-> 3.2 modify BackendAdapter.py line 17 and line 31, put your local path of **DLVisDebugger** and **Activelearning** there
-```console
-$ vim git_space/training-visualization-frontend/server/BackendAdapter.py
+$ vim git_space/training-visualization-frontend/server/timevis_backend/backend_adapter.py
 ```
 
 
