@@ -1,4 +1,15 @@
-# download bazel
+# download frontend and backend repos
+```console
+$ cd git_space
+# timevis
+$ git clone https://github.com/xianglinyang/DLVisDebugger.git
+# active learning related
+$ git clone https://github.com/xianglinyang/ActiveLearning.git
+# frontend
+$ git clone https://github.com/llmhyy/training-visualization-frontend.git
+```
+
+# download bazel （build frontend）
 
 1. install Bazel for mac： [reference](https://docs.bazel.build/versions/main/install-os-x.html). 
 
@@ -46,16 +57,7 @@ check whether installation successful
 ```console
 $ bazel --version
 ```
-# download frontend and backend repos
-```console
-$ cd git_space
-# timevis
-$ git clone https://github.com/xianglinyang/DLVisDebugger.git
-# active learning related
-$ git clone https://github.com/xianglinyang/ActiveLearning.git
-# frontend
-$ git clone https://github.com/llmhyy/training-visualization-frontend.git
-```
+
 #  config
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
