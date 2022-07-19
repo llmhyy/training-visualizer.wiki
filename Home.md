@@ -21,10 +21,10 @@
 ```console
 > bazel version
 ```
-    
-    ***tips:***
-         1.use the branch "withoutBackend"
-         2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)
+  
+**tips:**
+  1.use the branch "withoutBackend"
+  2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)
 
 
 example: ubuntu
