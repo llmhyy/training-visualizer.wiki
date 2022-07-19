@@ -13,6 +13,15 @@
       but there may be more (e.g. Starlark rules). Bazel shows an error if a build target needs Bash but Bazel could not locate 
       it.(In fact, it is to create a linux-like environment for bazel under windows.)
       [why MSYS2](https://docs.bazel.build/versions/main/install-windows.html)
+
+      You will likely need these to build and run targets that depend on Bash. MSYS2 does not install these tools by default, so 
+      you need to install them manually. Projects that depend on Bash tools in PATH need this step (for example TensorFlow).
+      Open the MSYS2 terminal and run this command:
+      ```console
+      pacman -S zip unzip patch diffutils git
+      ```
+      Optional: If you want to use Bazel from CMD or Powershell and still be able to use Bash tools, make sure to add 
+      <MSYS2_INSTALL_PATH>/usr/bin to your PATH environment variable.
       
   (4) add environment variable: <br/>
       BAZEL_SH =C:\msys64\usr\bin\bash.exe<br/>
