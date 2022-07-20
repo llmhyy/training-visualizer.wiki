@@ -50,6 +50,10 @@ Then use the IIs that comes with windows to deploy static web pages<br/>
 2.打开控制面板－－＞选择＂程序＂－－＞选择＂程序和功能＂－－＞打开”启用或关闭Windows功能“<br/>
 Select the function of Windows to open, as shown in the figure below (the most basic function of static page)
 ![image](https://user-images.githubusercontent.com/38521787/180019379-84ee1539-0df8-4a69-a218-e4ddadba854d.png)
+3、Right-click on the computer's Start menu, select "Computer Management", select "Services and Applications", open the IIS Management Console, right-click on "Websites", and select "Add Website";
+![image](https://user-images.githubusercontent.com/38521787/180019808-3cba93db-2a3b-492e-b7e4-f3c544e335c9.png)
+Set the information of the website, select the physical path to select the website folder website set in the first step, If you have to use port 80, please stop the original default website service.<br/>
+After completing the setup, open localhost:port you will see a list of resources,Then select standalone.html, you can see the login interface of the project.
 
 
 **build and run on windows by using IIS ============ end =======================**
