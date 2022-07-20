@@ -1,4 +1,4 @@
-# download bazel （build frontend）
+## download bazel （build frontend）
 
 1. install Bazel for windows:[reference](https://docs.bazel.build/versions/main/install-windows.html) <br/>
    (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145) (If it prompts that other versions have been installed during the installation process, there is no need to repeat the installation)<br/>
@@ -24,7 +24,7 @@
 ```console
 > bazel version
 ```
-**build and run on windows by using IIS ============== start ===============**
+## build and run on windows by using IIS 
 ```console
 > cd tensorboard\tensorboard\plugins\projector
 > bazel build:all
@@ -45,33 +45,15 @@ Set the information of the website, select the physical path to select the websi
 After completing the setup, open localhost:port you will see a list of resources,Then select standalone.html, you can see the login interface of the project.
 
 tips：
-If you encounter some problems during access, such as 403 and other error codes, you can operate according to the interface instructions. If it is still unsuccessful, it is recommended to directly point the physical path of default website service（port 80） to vz_projector.
+- If you encounter some problems during access, such as 403 and other error codes, you can operate according to the interface 
+
+- instructions. If it is still unsuccessful, it is recommended to directly point the physical path of default website service（port 80） to vz_projector.
+
+- use the branch "withoutBackend"<br/>
 
 
-**build and run on windows by using IIS ============ end =======================**
 
-**tips:**
-  1.use the branch "withoutBackend"<br/>
-  2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)  
-
-3. install Bazel for linux
-
-example: ubuntu
-```console
-$ sudo apt install apt-transport-https curl gnupg
-$ curl -fsSL https://bazel.build/bazel-release.pub.gpg | gpg --dearmor > bazel.gpg
-$ sudo mv bazel.gpg /etc/apt/trusted.gpg.d/
-$ echo "deb [arch=amd64] https://storage.googleapis.com/bazel-apt stable jdk1.8" | sudo tee /etc/apt/sources.list.d/bazel.list
-$ sudo apt update && sudo apt install bazel
-```
-to specify the version of bazel use ```sudo apt install bazel-5.2.0```. 
-
-check whether installation successful
-```console
-$ bazel --version
-```
-
-#  config （backend）
+##  config （backend）
 > We need to release timevis and active learning backend as python lib in the future. After that only download and import those lib would be enough.  
 
 > 3.1 modify BackendAdapter.py line 17 and line 31, put your local path of **DLVisDebugger** and **Activelearning** there
@@ -80,7 +62,7 @@ $ vim git_space/training-visualization-frontend/server/timevis_backend/backend_a
 ```
 
 
-#  Requirements to run backend are in ```requirements.txt``` under backend repo. （backend）
+## Requirements to run backend are in ```requirements.txt``` under backend repo. （backend）
 
 conda downloading instruction from [here](https://docs.anaconda.com/anaconda/install/linux/). One simple instruction here:
 ```console
@@ -100,7 +82,7 @@ $ conda install pytorch torchvision torchaudio cudatoolkit=11.3 -c pytorch
 ```
 Check which pytorch version to select from [here](https://pytorch.org/get-started/locally/)
 
-#  download toy dataset to play with
+##  download toy dataset to play with
 
 ```console
 $ pip install gdown # for downloading large file from google drive
@@ -113,9 +95,8 @@ $ sh run.sh
 ```
 You can specify which gpu to use in config.py. If none, set ```"GPU"=None```. The default is ```"GPU"="0"```
 
-# start
+# start backend
 
-1. start backend
 ```console
 $(base) conda activate timevis
 $(timevis) cd training-visualization-frontend/server
