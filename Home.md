@@ -47,6 +47,8 @@ After that you will see that a vz-projector folder has been generated under the 
 
 Then use the IIs that comes with windows to deploy static web pages<br/>
 1.After selecting the folder, right-click and select "Properties"--> Select the "Security" tab--> Click "Edit" to set user permissions--> Click "Add" user--> Input in the new dialog box that pops up everyone" and then click "Check Name"--> If there is no error, click "Confirm"--> Then click "OK" to complete the modification of user permissions; (the default is only read-only, which is enough for static pages)<br/>
+2.Copy the standalone_projector_config.json（training-visualization-frontend/tensorboard/tensorboard/plugins/projector/vz_projector/standalone_projector_config.json） file to the \Users\yourpath\_bazel_sxzdh\5lbeutqe\execroot\org_tensorflow_tensorboard\tensorboard\plugins\projector\vz-projector folder
+
 2.打开控制面板－－＞选择＂程序＂－－＞选择＂程序和功能＂－－＞打开”启用或关闭Windows功能“<br/>
 Select the function of Windows to open, as shown in the figure below (the most basic function of static page)
 ![image](https://user-images.githubusercontent.com/38521787/180019379-84ee1539-0df8-4a69-a218-e4ddadba854d.png)
