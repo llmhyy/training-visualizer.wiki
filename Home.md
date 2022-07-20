@@ -37,7 +37,7 @@ $ git clone https://github.com/llmhyy/training-visualization-frontend.git
 ```console
 > bazel version
 ```
-**build and run on windows by using IIS ==================== start ==================================**
+**build and run on windows by using IIS ============== start ===============**
 ```console
 > cd tensorboard\tensorboard\plugins\projector
 > bazel build:all
@@ -48,7 +48,7 @@ After that you will see that a vz-projector folder has been generated under the 
 Then use the IIs that comes with windows to deploy static web pages<br/>
 
 
-**build and run on windows by using IIS ====================== end =======================================**
+**build and run on windows by using IIS ============ end =======================**
 **tips:**
   1.use the branch "withoutBackend"<br/>
   2.[Using Bazel on Windows](https://docs.bazel.build/versions/main/windows.html#best-practices)  
