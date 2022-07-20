@@ -2,7 +2,18 @@
 
 1. install Bazel for windows:[reference](https://docs.bazel.build/versions/main/install-windows.html) <br/>
    (1)[Install the prerequisites](https://www.microsoft.com/en-us/download/details.aspx?id=48145) (If it prompts that other versions have been installed during the installation process, there is no need to repeat the installation)<br/>
-   (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) | [bazel-3.2.0-windows-x86_64.exe](https://github.com/bazelbuild/bazel/releases/download/3.2.0/bazel-3.2.0-windows-x86_64.exe)<br/>
+   (2) You need to add environment variables for bazel to compile c++<br/>
+        a.Go to Start Menu > Settings.<br/>
+        b.Find the setting “Edit environment variables for your account”<br/>
+        c.Look at the list on the top (“User variables for <username>”), and click the “New…” button below it.<br/>
+        d.For “Variable name”, enter BAZEL_VC<br/>
+        e.Click “Browse Directory…”<br/>
+        f.Navigate to the VC directory of Visual Studio.<br/>
+        For example, this might be C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC on your system.
+        Select the VC folder and click OK
+
+   (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) you can download 5.2.0
+
    (3) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
        MSYS2 is a software distro and building platform for Windows. It contains Bash and common Unix tools (like grep, tar, 
        git).(In fact, it is to create a linux-like environment for bazel under windows.)
@@ -19,7 +30,7 @@
       
   (4) add environment variable: <br/>
       BAZEL_SH =C:\msys64\usr\bin\bash.exe<br/>
-      Rename the previously downloaded bazel-3.2.0-windows-x86_64.exe to bazel.exe and put it in C:\msys64
+      Rename the previously downloaded bazel-x.x.x-windows-x86_64.exe to bazel.exe and put it in C:\msys64
       Administrator runs cmd to verify   
 ```console
 > bazel version
