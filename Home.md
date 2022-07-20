@@ -55,6 +55,9 @@ Select the function of Windows to open, as shown in the figure below (the most b
 Set the information of the website, select the physical path to select the website folder website set in the first step, If you have to use port 80, please stop the original default website service.<br/>
 After completing the setup, open localhost:port you will see a list of resources,Then select standalone.html, you can see the login interface of the project.
 
+tips：
+If you encounter some problems during access, such as 403 and other error codes, you can operate according to the interface instructions. If it is still unsuccessful, it is recommended to directly point the physical path of default website service（port 80） to vz_projector.
+
 
 **build and run on windows by using IIS ============ end =======================**
 **tips:**
