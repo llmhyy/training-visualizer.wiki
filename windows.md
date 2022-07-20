@@ -43,8 +43,7 @@
 you will see build successfully<br/>
 After that you will see that a vz-projector folder has been generated under the folder：\Users\yourpath\_bazel_sxzdh\5lbeutqe\execroot\org_tensorflow_tensorboard\tensorboard\plugins\projector<br/>
 
-Then use the IIs that comes with windows to deploy static web pages<br/>
-
+**Then use the IIs that comes with windows to deploy static web pages**<br/>
 1.After selecting the folder, right-click and select "Properties"--> Select the "Security" tab--> Click "Edit" to set user permissions--> Click "Add" user--> Input in the new dialog box that pops up everyone" and then click "Check Name"--> If there is no error, click "Confirm"--> Then click "OK" to complete the modification of user permissions;<br/>
 
 2.Copy the standalone_projector_config.json（training-visualization-frontend/tensorboard/tensorboard/plugins/projector/vz_projector/standalone_projector_config.json） file to the \Users\yourpath\_bazel_sxzdh\5lbeutqe\execroot\org_tensorflow_tensorboard\tensorboard\plugins\projector\vz-projector folder
