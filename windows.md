@@ -12,7 +12,7 @@
         For example, this might be C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC on your system.
         Select the VC folder and click OK
 
-   (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) you can download 5.2.0
+   (2)download the Bazel binary: [releases](https://github.com/bazelbuild/bazel/releases) you can download 3.2.0
 
    (3) Installing compilers: download: [MSYS2 x86_64](https://www.msys2.org/)<br/>
        MSYS2 is a software distro and building platform for Windows. It contains Bash and common Unix tools (like grep, tar, 
@@ -48,7 +48,7 @@ After that you will see that a vz-projector folder has been generated under the 
 
 2.Copy the standalone_projector_config.json（training-visualization-frontend/tensorboard/tensorboard/plugins/projector/vz_projector/standalone_projector_config.json） file to the \Users\yourpath\_bazel_sxzdh\5lbeutqe\execroot\org_tensorflow_tensorboard\tensorboard\plugins\projector\vz-projector folder
 
-2.打开控制面板－－＞选择＂程序＂－－＞选择＂程序和功能＂－－＞打开”启用或关闭Windows功能“<br/>
+2.打开控制面板(open Contral Panel)－－＞选择＂程序＂－－＞选择＂程序和功能＂－－＞打开”启用或关闭Windows功能“<br/>
 Select the function of Windows to open, as shown in the figure below (the most basic function of static page)
 ![image](https://user-images.githubusercontent.com/38521787/180019379-84ee1539-0df8-4a69-a218-e4ddadba854d.png)
 
